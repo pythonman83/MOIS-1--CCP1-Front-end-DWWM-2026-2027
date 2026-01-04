@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO de base -->
+    <meta name="description" content="MOIS 1 - Démarrage & bases HTML5/CSS3 : Formation complète de 105h pour maîtriser les fondamentaux du développement web front-end. HTML5, CSS3, environnement de développement et anglais technique.">
+    <meta name="keywords" content="HTML5, CSS3, formation développeur web, VS Code, Git, Node.js, sémantique HTML, box model CSS, positionnement CSS, anglais technique, MODE 83, DWWM">
+    <meta name="author" content="MODE 83 - Jean-Claude Ferré">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+    <!-- Canonical (OBLIGATOIRE Lighthouse) -->
+    <link rel="canonical" href="https://www.mode83.fr/formation-dwwm-mois1-html5-css3">
+
+    <!-- Langue -->
+    <meta http-equiv="Content-Language" content="fr">
+
+    <!-- Open Graph (Facebook, LinkedIn, Discord, WhatsApp…) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="MODE 83">
+    <meta property="og:title" content="MOIS 1 - Bases HTML5/CSS3 | Formation DWWM 2026 | MODE 83">
+    <meta property="og:description" content="105h de formation intensive : HTML5, CSS3, environnement de développement et anglais technique. Démarrez votre parcours de développeur web front-end.">
+    <meta property="og:url" content="https://www.mode83.fr/formation-dwwm-mois1-html5-css3">
+    <meta property="og:image" content="https://www.mode83.fr/assets/images/og-mois1-html5-css3.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="MOIS 1 - Formation HTML5 CSS3 MODE 83">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MOIS 1 - Bases HTML5/CSS3 | MODE 83">
+    <meta name="twitter:description" content="105h de formation intensive pour maîtriser les fondamentaux du développement web front-end.">
+    <meta name="twitter:image" content="https://www.mode83.fr/assets/images/og-mois1-html5-css3.jpg">
+
+    <!-- Mobile & UX -->
+    <meta name="theme-color" content="#0a1628">
+    <meta name="msapplication-TileColor" content="#0a1628">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <!-- Performance & SEO technique -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- Bootstrap 5.3.0 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Highlight.js pour coloration syntaxique -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+
+    <title>MOIS 1 - Démarrage & bases HTML5/CSS3 | Formation DWWM 2026 | MODE 83</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+    <!-- Défilement de la progression -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- Défilement de la progression -->
+
+    <!-- Fond animé -->
+    <div class="bg-animated"></div>
+    <div class="grid-pattern"></div>
+    <!-- Fond animé -->
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-code-slash me-2"></i>MODE 83 DRAGUIGNAN
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Bouton de navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#programme">Programme</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#environnement">Environnement</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#html5">HTML5</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#css3">CSS3</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#anglais">Anglais</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Navigation -->
+
+    <!-- Section Héros -->
+    <section class="hero-section" id="accueil">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-9">
+                    <div class="hero-badge">
+                        <i class="bi bi-calendar-check-fill me-2"></i>
+                        MOIS 1 • CCP1 Front-end
+                    </div>
+                    <h1 class="hero-title hero-title-with-icon">
+                      <span class="hero-title-text">
+                         Démarrage & bases
+                      </span>
+
+                      <img 
+                       src="images/favicon.png"
+                       alt="HTML5 CSS3 Technical English"
+                       class="hero-title-icon"
+                       loading="lazy"
+                      />
+
+                      <br>
+                      <span class="gradient-text">HTML5 / CSS3</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Bienvenue dans votre première étape vers la maîtrise du développement web ! 
+                        Ce mois fondateur de 105 heures vous permettra d'acquérir les bases solides 
+                        indispensables à tout développeur front-end professionnel.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">105h</span>
+                            <span class="stat-label">De formation</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">5</span>
+                            <span class="stat-label">Modules</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">100%</span>
+                            <span class="stat-label">Pratique</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">CCP1</span>
+                            <span class="stat-label">Compétence</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#programme" class="btn btn-gradient">
+                            <i class="bi bi-play-circle me-2"></i>Démarrer le programme
+                        </a>
+                        <a href="#html5" class="btn btn-outline-light-custom">
+                            <i class="bi bi-code-square me-2"></i>Voir les exemples
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 d-none d-lg-block">
+                    <div class="hero-icon-container">
+                        <div class="floating-icon">
+                            <i class="bi bi-filetype-html" style="font-size: 4rem; color: var(--accent-orange);"></i>
+                        </div>
+                        <div class="floating-icon" style="animation-delay: 0.5s;">
+                            <i class="bi bi-filetype-css" style="font-size: 4rem; color: var(--accent-blue);"></i>
+                        </div>
+                        <div class="floating-icon" style="animation-delay: 1s;">
+                            <i class="bi bi-code-slash" style="font-size: 4rem; color: var(--accent-cyan);"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section Héros -->
+
+    <!-- Introduction motivante -->
+    <section class="section" style="padding-top: 50px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card intro-card fade-in">
+                        <div class="intro-icon">
+                            <i class="bi bi-rocket-takeoff"></i>
+                        </div>
+                        <h3 class="intro-title">Embarquez dans l'aventure du développement web !</h3>
+                        <p class="intro-text" style="font-size: 1.2rem;">
+                            Chers futurs développeurs,<br><br>
+                            
+                            Vous êtes sur le point de franchir la première porte d'un univers passionnant : 
+                            le <strong>développement web front-end</strong>. <br> Ce premier mois est crucial, 
+                            car il pose les fondations sur lesquelles reposera toute votre expertise future.
+                            <br><br>
+                            
+                            Pendant ces <strong>105 heures intensives</strong>, vous allez découvrir les technologies 
+                            qui font fonctionner le web moderne. <br> Du simple éditeur de texte aux langages HTML5 et CSS3, 
+                            vous apprendrez à <strong>créer des pages web structurées, accessibles et esthétiques</strong>.
+                            <br><br>
+                            
+                            Chaque concept sera exploré en profondeur, chaque ligne de code sera expliquée, 
+                            et chaque exercice vous rapprochera de votre objectif : devenir un développeur web compétent 
+                            et recherché sur le marché du travail.
+                            <br><br>
+                            
+                            <strong class="gradient-text">Soyez curieux, soyez persévérants, et surtout... codez, codez, codez !</strong>
+                            <br><br>
+                            
+                            Votre formateur,<br>
+                            <em>Jean-Claude Lugo - MODE 83</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Introduction motivante -->
+
+    <!-- Programme détaillé -->
+    <section class="section" id="programme">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge"><i class="bi bi-list-check me-2"></i>Programme détaillé</span>
+                <h2 class="section-title">Les 5 modules du MOIS 1</h2>
+                <p class="section-desc">Un parcours progressif et structuré pour maîtriser les fondamentaux</p>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Module 1 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge">
+                            <i class="bi bi-1-circle-fill"></i>
+                        </div>
+                        <h4 class="timeline-title">Accueil, positionnement et objectifs de formation</h4>
+                        <p class="timeline-desc" style="font-size: 1.2rem;">
+                            Démarrage de la formation avec présentation du <a href="doc/Référentiel_Activités_Compétences_Evaluation_TP_DWWM.pdf" target="_blank" style="color: #fff; text-decoration: none;">référentiel RNCP,</a> 
+                            évaluation de vos compétences initiales et définition de vos objectifs personnels.
+                        </p>
+                        <div class="timeline-content">
+                            <ul class="custom-list" style="font-size: 1.2rem;">
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Présentation du titre professionnel DWWM</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i><a href="https://repertoirenationaldescertificationsprofessionnelles.fr/RNCP37674.html" target="_blank" style="color: #fff; text-decoration: none;">Référentiel RNCP37674</a> et compétences CCP1/CCP2</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Test de positionnement initial</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Construction du parcours individualisé</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Règlement intérieur et charte numérique</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot" style="background: var(--accent-cyan);"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge" style="background: var(--accent-cyan);">
+                            <i class="bi bi-2-circle-fill"></i>
+                        </div>
+                        <h4 class="timeline-title">Installation environnement de développement</h4>
+                        <p class="timeline-desc" style="font-size: 1.2rem;">
+                            Mise en place complète de votre poste de travail professionnel avec les outils 
+                            indispensables du développeur moderne.
+                        </p>
+                        <div class="timeline-content">
+                            <ul class="custom-list" style="font-size: 1.2rem;">
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Installation et configuration de <strong><a href="https://code.visualstudio.com/download" target="_blank" style="color: #fff; text-decoration: none;">Visual Studio Code</a></strong></li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Extensions essentielles (Live Server, Prettier, ESLint)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i> Installation de  <strong>Git</strong> et création compte GitHub</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Configuration de <strong> Node.js</strong> et npm</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Navigateurs et outils de développement (DevTools)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 3 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot" style="background: var(--accent-orange);"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge" style="background: var(--accent-orange);">
+                            <i class="bi bi-3-circle-fill"></i>
+                        </div>
+                        <h4 class="timeline-title">Fondamentaux HTML5</h4>
+                        <p class="timeline-desc" style="font-size: 1.2rem;">
+                            Maîtrise complète du langage de structuration du web : HTML5 sémantique, 
+                            accessible et conforme aux standards W3C.
+                        </p>
+                        <div class="timeline-content">
+                            <ul class="custom-list" style="font-size: 1.2rem;">
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Structure d'un document HTML5 (doctype, head, body)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Balises sémantiques (header, nav, main, article, section, footer)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Formulaires accessibles et validation HTML5</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Tableaux, listes et structuration du contenu</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Accessibilité (ARIA, attributs alt, rôles)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 4 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot" style="background: var(--accent-blue);"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge" style="background: var(--accent-blue);">
+                            <i class="bi bi-4-circle-fill"></i>
+                        </div>
+                        <h4 class="timeline-title">Initiation CSS3</h4>
+                        <p class="timeline-desc" style="font-size: 1.2rem;">
+                            Découverte du langage de mise en forme : sélecteurs, box model, positionnement 
+                            et création de vos premières mises en page professionnelles.
+                        </p>
+                        <div class="timeline-content">
+                            <ul class="custom-list" style="font-size: 1.2rem;">
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Syntaxe CSS3 et sélecteurs (classe, ID, attribut, pseudo)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Box model (margin, border, padding, content)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Positionnement (static, relative, absolute, fixed, sticky)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Display (block, inline, inline-block, none)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Couleurs, typographie et unités de mesure</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 5 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot" style="background: var(--accent-green);"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge" style="background: var(--accent-green);">
+                            <i class="bi bi-5-circle-fill"></i>
+                        </div>
+                        <h4 class="timeline-title">Anglais technique</h4>
+                        <p class="timeline-desc" style="font-size: 1.2rem;">
+                            Acquisition du vocabulaire technique anglais indispensable pour lire la documentation, 
+                            comprendre les messages d'erreur et communiquer avec la communauté internationale.
+                        </p>
+                        <div class="timeline-content">
+                            <ul class="custom-list" style="font-size: 1.2rem;">
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Vocabulaire HTML (tag, attribute, element, markup)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Vocabulaire CSS (selector, property, value, stylesheet)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Termes de développement (browser, server, client, responsive)</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Lecture de documentation technique en anglais</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Compréhension des messages d'erreur courants</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environnement de développement -->
+    <section class="section bg-darker" id="environnement">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.2rem;"><i class="bi bi-tools me-2"></i>Module 2</span>
+                <h2 class="section-title">Installation de l'environnement de développement</h2>
+                <p class="section-desc" style="font-size: 1.4rem;">Les outils professionnels du développeur web moderne</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="glass-card text-center h-100">
+                        <div class="tool-icon">
+                            <i class="bi bi-code-square" style="font-size: 3.5rem; color: var(--accent-blue);"></i>
+                        </div>
+                        <h4 class="mt-3">Visual Studio Code</h4>
+                        <p class="text-white mb-3" style="font-size: 1.05rem;">L'éditeur de code le plus populaire et puissant</p>
+                        <div class="text-start">
+                            <p class="small mb-2" style="font-size: 1.2rem;"><strong>Extensions essentielles :</strong></p>
+                            <ul class="small custom-list" style="font-size: 1.2rem;">
+                                <li>Live Server</li>
+                                <li>Prettier - Code formatter</li>
+                                <li>ESLint</li>
+                                <li>Auto Rename Tag</li>
+                                <li>IntelliSense for CSS</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="glass-card text-center h-100">
+                        <div class="tool-icon">
+                            <i class="bi bi-git" style="font-size: 3.5rem; color: var(--accent-orange);"></i>
+                        </div>
+                        <h4 class="mt-3">Git & GitHub</h4>
+                        <p class="text-white mb-3" style="font-size: 1.05rem;">Système de contrôle de version indispensable</p>
+                        <div class="text-start">
+                            <p class="small mb-2" style="font-size: 1.2rem;"><strong>Commandes de base :</strong></p>
+                            <ul class="small custom-list" style="font-size: 1.2rem;">
+                                <li>git init</li>
+                                <li>git add .</li>
+                                <li>git commit -m</li>
+                                <li>git push</li>
+                                <li>git pull</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="glass-card text-center h-100">
+                        <div class="tool-icon">
+                            <i class="bi bi-hdd-network" style="font-size: 3.5rem; color: var(--accent-green);"></i>
+                        </div>
+                        <h4 class="mt-3">Node.js & npm</h4>
+                        <p class="text-white mb-3" style="font-size: 1.05rem;">Runtime JavaScript et gestionnaire de paquets</p>
+                        <div class="text-start">
+                            <p class="small mb-2" style="font-size: 1.2rem;"><strong>Utilisation :</strong></p>
+                            <ul class="small custom-list" style="font-size: 1.2rem;">
+                                <li>Installation de bibliothèques</li>
+                                <li>Outils de build</li>
+                                <li>Scripts automatisés</li>
+                                <li>Serveur de développement</li>
+                                <li>npm install / npm start</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exemple de configuration -->
+            <div class="row fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="code-card">
+                        <div class="code-header">
+                            <div class="code-title">
+                                <i class="bi bi-file-earmark-code me-2"></i>
+                                Configuration VS Code - settings.json
+                            </div>
+                            <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                <i class="bi bi-clipboard"></i>
+                                <span class="copy-text">Copier</span>
+                            </button>
+                        </div>
+                        <pre><code class="language-json">{
+  "editor.fontSize": 14,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "emmet.triggerExpansionOnTab": true,
+  "prettier.singleQuote": true,
+  "prettier.semi": true,
+  "css.validate": true,
+  "html.format.wrapLineLength": 80
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HTML5 Section -->
+    <section class="section" id="html5">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.2rem;"><i class="bi bi-filetype-html me-2"></i>Module 3</span>
+                <h2 class="section-title">Fondamentaux HTML5</h2>
+                <p class="section-desc" style="font-size: 1.3rem;">Le langage de structuration du web moderne</p>
+            </div>
+
+            <!-- Structure de base -->
+            <div class="row mb-5 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="bi bi-file-code me-2"></i>Structure d'un document HTML5</h4>
+                        <p class="mb-4" style="font-size: 1.2rem;">
+                            Chaque page web commence par une structure de base standardisée. <br> 
+                            Le doctype HTML5 indique au navigateur que nous utilisons la dernière version du standard.
+                        </p>
+                        
+                        <div class="code-card">
+                            <div class="code-header">
+                                <div class="code-title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>
+                                    structure-base.html
+                                </div>
+                                <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                    <i class="bi bi-clipboard"></i>
+                                    <span class="copy-text">Copier</span>
+                                </button>
+                            </div>
+                            <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+  &lt;!-- Encodage des caractères (OBLIGATOIRE) --&gt;
+  &lt;meta charset="UTF-8"&gt;
+  
+  &lt;!-- Viewport pour responsive design --&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  
+  &lt;!-- Description pour le SEO --&gt;
+  &lt;meta name="description" content="Description de ma page web"&gt;
+  
+  &lt;!-- Titre de la page (affiché dans l'onglet) --&gt;
+  &lt;title&gt;Ma première page HTML5&lt;/title&gt;
+  
+  &lt;!-- Lien vers la feuille de style CSS --&gt;
+  &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Contenu visible de la page --&gt;
+  &lt;h1&gt;Bienvenue sur ma page&lt;/h1&gt;
+  &lt;p&gt;Ceci est mon premier document HTML5.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Balises sémantiques -->
+            <div class="row mb-5 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="bi bi-diagram-3 me-2"></i>Balises sémantiques HTML5</h4>
+                        <p class="mb-4" style="font-size: 1.2rem;">
+                            Les balises sémantiques donnent du sens à la structure de votre page. <br> 
+                            Elles améliorent l'accessibilité, le SEO et la lisibilité du code.
+                        </p>
+                        
+                        <div class="code-card">
+                            <div class="code-header">
+                                <div class="code-title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>
+                                    structure-semantique.html
+                                </div>
+                                <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                    <i class="bi bi-clipboard"></i>
+                                    <span class="copy-text">Copier</span>
+                                </button>
+                            </div>
+                            <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Structure sémantique HTML5&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- En-tête de la page --&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Mon Site Web&lt;/h1&gt;
+    &lt;p&gt;Un site moderne et accessible&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Navigation principale --&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#accueil"&gt;Accueil&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#services"&gt;Services&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+
+  &lt;!-- Contenu principal --&gt;
+  &lt;main&gt;
+    &lt;!-- Article autonome --&gt;
+    &lt;article&gt;
+      &lt;h2&gt;Titre de l'article&lt;/h2&gt;
+      &lt;p&gt;Contenu de l'article...&lt;/p&gt;
+      
+      &lt;!-- Section dans l'article --&gt;
+      &lt;section&gt;
+        &lt;h3&gt;Introduction&lt;/h3&gt;
+        &lt;p&gt;Texte d'introduction...&lt;/p&gt;
+      &lt;/section&gt;
+      
+      &lt;section&gt;
+        &lt;h3&gt;Développement&lt;/h3&gt;
+        &lt;p&gt;Développement du sujet...&lt;/p&gt;
+      &lt;/section&gt;
+    &lt;/article&gt;
+
+    &lt;!-- Contenu annexe --&gt;
+    &lt;aside&gt;
+      &lt;h3&gt;Articles connexes&lt;/h3&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Article 1&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Article 2&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/aside&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Pied de page --&gt;
+  &lt;footer&gt;
+    &lt;p&gt;&copy; 2026 Mon Site Web. Tous droits réservés.&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulaire accessible -->
+            <div class="row mb-5 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="bi bi-ui-checks me-2"></i>Formulaire HTML5 accessible</h4>
+                        <p class="mb-4" style="font-size: 1.2rem;">
+                            Les formulaires sont essentiels pour l'interaction utilisateur. <br> 
+                            HTML5 apporte de nombreux types de champs et validations intégrées.
+                        </p>
+                        
+                        <div class="code-card">
+                            <div class="code-header">
+                                <div class="code-title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>
+                                    formulaire-contact.html
+                                </div>
+                                <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                    <i class="bi bi-clipboard"></i>
+                                    <span class="copy-text">Copier</span>
+                                </button>
+                            </div>
+                            <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Formulaire de contact&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;main&gt;
+    &lt;h1&gt;Contactez-nous&lt;/h1&gt;
+    
+    &lt;!-- Formulaire avec attributs d'accessibilité --&gt;
+    &lt;form action="/submit" method="POST"&gt;
+      
+      &lt;!-- Champ texte avec label associé --&gt;
+      &lt;div&gt;
+        &lt;label for="nom"&gt;Nom complet *&lt;/label&gt;
+        &lt;input 
+          type="text" 
+          id="nom" 
+          name="nom" 
+          required 
+          minlength="2"
+          maxlength="50"
+          aria-required="true"
+          placeholder="Jean Dupont"
+        &gt;
+      &lt;/div&gt;
+
+      &lt;!-- Champ email avec validation --&gt;
+      &lt;div&gt;
+        &lt;label for="email"&gt;Email *&lt;/label&gt;
+        &lt;input 
+          type="email" 
+          id="email" 
+          name="email" 
+          required
+          aria-required="true"
+          placeholder="jean.dupont@exemple.fr"
+        &gt;
+      &lt;/div&gt;
+
+      &lt;!-- Champ téléphone --&gt;
+      &lt;div&gt;
+        &lt;label for="telephone"&gt;Téléphone&lt;/label&gt;
+        &lt;input 
+          type="tel" 
+          id="telephone" 
+          name="telephone"
+          pattern="[0-9]{10}"
+          placeholder="0612345678"
+        &gt;
+      &lt;/div&gt;
+
+      &lt;!-- Champ date --&gt;
+      &lt;div&gt;
+        &lt;label for="date"&gt;Date souhaitée&lt;/label&gt;
+        &lt;input 
+          type="date" 
+          id="date" 
+          name="date"
+          min="2026-01-01"
+        &gt;
+      &lt;/div&gt;
+
+      &lt;!-- Liste déroulante --&gt;
+      &lt;div&gt;
+        &lt;label for="sujet"&gt;Sujet *&lt;/label&gt;
+        &lt;select id="sujet" name="sujet" required&gt;
+          &lt;option value=""&gt;Sélectionnez un sujet&lt;/option&gt;
+          &lt;option value="info"&gt;Demande d'information&lt;/option&gt;
+          &lt;option value="devis"&gt;Demande de devis&lt;/option&gt;
+          &lt;option value="support"&gt;Support technique&lt;/option&gt;
+        &lt;/select&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Zone de texte --&gt;
+      &lt;div&gt;
+        &lt;label for="message"&gt;Message *&lt;/label&gt;
+        &lt;textarea 
+          id="message" 
+          name="message" 
+          rows="5"
+          required
+          minlength="10"
+          maxlength="500"
+          placeholder="Votre message ici..."
+        &gt;&lt;/textarea&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Cases à cocher --&gt;
+      &lt;div&gt;
+        &lt;input 
+          type="checkbox" 
+          id="newsletter" 
+          name="newsletter"
+        &gt;
+        &lt;label for="newsletter"&gt;
+          Je souhaite recevoir la newsletter
+        &lt;/label&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Bouton d'envoi --&gt;
+      &lt;button type="submit"&gt;Envoyer le message&lt;/button&gt;
+      &lt;button type="reset"&gt;Réinitialiser&lt;/button&gt;
+    &lt;/form&gt;
+  &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tableau accessible -->
+            <div class="row fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="bi bi-table me-2"></i>Tableau HTML5 accessible</h4>
+                        <p class="mb-4" style="font-size: 1.2rem;">
+                            Les tableaux permettent de présenter des données structurées de manière claire et accessible.
+                        </p>
+                        
+                        <div class="code-card">
+                            <div class="code-header">
+                                <div class="code-title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>
+                                    tableau-formations.html
+                                </div>
+                                <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                    <i class="bi bi-clipboard"></i>
+                                    <span class="copy-text">Copier</span>
+                                </button>
+                            </div>
+                            <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Tableau des formations&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;main&gt;
+    &lt;h1&gt;Planning des formations DWWM&lt;/h1&gt;
+    
+    &lt;!-- Tableau avec caption pour l'accessibilité --&gt;
+    &lt;table&gt;
+      &lt;caption&gt;
+        Programme de formation sur 9 mois - 2026
+      &lt;/caption&gt;
+      
+      &lt;!-- En-tête du tableau --&gt;
+      &lt;thead&gt;
+        &lt;tr&gt;
+          &lt;th scope="col"&gt;Mois&lt;/th&gt;
+          &lt;th scope="col"&gt;Module&lt;/th&gt;
+          &lt;th scope="col"&gt;Durée&lt;/th&gt;
+          &lt;th scope="col"&gt;Compétence&lt;/th&gt;
+        &lt;/tr&gt;
+      &lt;/thead&gt;
+      
+      &lt;!-- Corps du tableau --&gt;
+      &lt;tbody&gt;
+        &lt;tr&gt;
+          &lt;td&gt;Mois 1&lt;/td&gt;
+          &lt;td&gt;HTML5 / CSS3 Bases&lt;/td&gt;
+          &lt;td&gt;105h&lt;/td&gt;
+          &lt;td&gt;CCP1&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+          &lt;td&gt;Mois 2&lt;/td&gt;
+          &lt;td&gt;CSS Avancé & Maquettage&lt;/td&gt;
+          &lt;td&gt;105h&lt;/td&gt;
+          &lt;td&gt;CCP1&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+          &lt;td&gt;Mois 3&lt;/td&gt;
+          &lt;td&gt;JavaScript Fondamentaux&lt;/td&gt;
+          &lt;td&gt;105h&lt;/td&gt;
+          &lt;td&gt;CCP1&lt;/td&gt;
+        &lt;/tr&gt;
+      &lt;/tbody&gt;
+      
+      &lt;!-- Pied de tableau --&gt;
+      &lt;tfoot&gt;
+        &lt;tr&gt;
+          &lt;td colspan="2"&gt;&lt;strong&gt;Total période&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;&lt;strong&gt;315h&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;-&lt;/td&gt;
+        &lt;/tr&gt;
+      &lt;/tfoot&gt;
+    &lt;/table&gt;
+  &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSS3 Section -->
+    <section class="section bg-darker" id="css3">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.2rem;"><i class="bi bi-filetype-css me-2"></i>Module 4</span>
+                <h2 class="section-title">Initiation CSS3</h2>
+                <p class="section-desc" style="font-size: 1.3rem;">La mise en forme et le style de vos pages web</p>
+            </div>
+
+            <!-- Syntaxe CSS -->
+            <div class="row mb-5 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="bi bi-braces me-2"></i>Syntaxe CSS3 et sélecteurs</h4>
+                        <p class="mb-4" style="font-size: 1.2rem;">
+                            CSS (Cascading Style Sheets) permet de styliser vos pages HTML. <br> 
+                            La syntaxe est simple : sélecteur { propriété: valeur; }
+                        </p>
+                        
+                        <div class="code-card">
+                            <div class="code-header">
+                                <div class="code-title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>
+                                    selecteurs.css
+                                </div>
+                                <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                    <i class="bi bi-clipboard"></i>
+                                    <span class="copy-text">Copier</span>
+                                </button>
+                            </div>
+                            <pre><code class="language-css">/* ============================= */
+/* SÉLECTEURS CSS3 ESSENTIELS    */
+/* ============================= */
+
+/* 1. Sélecteur universel - Cible tous les éléments */
+* {
+  /* Supprime toutes les marges par défaut des navigateurs */
+  margin: 0;
+  /* Supprime tous les espacements internes par défaut */
+  padding: 0;
+  /* Inclut le padding et la bordure dans la largeur et la hauteur des éléments */
+  box-sizing: border-box;
+}
+
+/* 2. Sélecteur de balise - Cible toutes les balises h1 */
+h1 {
+  /* Définit la taille du texte (2 fois la taille de base du navigateur) */
+  font-size: 2rem;
+  /* Définit la couleur du texte (gris foncé) */
+  color: #333;
+  /* Rend le texte en gras */
+  font-weight: bold;
+}
+
+/* 3. Sélecteur de classe - Cible les éléments avec class="container" */
+.container {
+  /* Définit une largeur maximale de 1200 pixels pour éviter que le contenu ne soit trop large */
+  max-width: 1200px;
+  /* Centre horizontalement le conteneur dans la page */
+  margin: 0 auto;
+  /* Ajoute un espace intérieur de 20px à gauche et à droite */
+  padding: 0 20px;
+}
+
+/* 4. Sélecteur d'ID - Cible l'élément avec id="header" */
+#header {
+  /* Définit la couleur de fond du header (bleu foncé) */
+  background-color: #0a1628;
+  /* Ajoute un espace intérieur de 20px en haut et en bas */
+  padding: 20px 0;
+}
+
+/* 5. Sélecteur d'attribut - Cible les inputs de type email */
+/* Le sélecteur input[type="email"] cible uniquement les champs de formulaire de type email */
+input[type="email"] {
+  /* Définit une bordure bleue de 2 pixels autour du champ */
+  border: 2px solid #3b82f6;
+  /* Ajoute un espace intérieur de 10px pour un meilleur confort de saisie */
+  padding: 10px;
+}
+
+/* 6. Sélecteur descendant - Cible les p dans les div */
+/* Le sélecteur "div p" cible tous les paragraphes p qui se trouvent à l'intérieur d'un div */
+div p {
+  /* Définit l'espace entre les lignes du texte pour améliorer la lisibilité */
+  line-height: 1.6;
+  /* Ajoute un espace sous chaque paragraphe (marge du bas) */
+  margin-bottom: 1rem;
+}
+
+/* 7. Sélecteur enfant direct - Cible les li enfants directs de ul */
+/* Le sélecteur "ul > li" cible uniquement les éléments li qui sont des enfants directs d'une liste ul */
+ul > li {
+  /* Supprime les puces par défaut des listes */
+  list-style: none;
+  /* Ajoute un espace intérieur de 5px en haut et en bas de chaque élément de liste */
+  padding: 5px 0;
+}
+
+/* 8. Sélecteur de pseudo-classe - Survol de la souris */
+a:hover {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+/* 9. Sélecteur de pseudo-classe - Premier enfant */
+li:first-child {
+  font-weight: bold;
+}
+
+/* 10. Sélecteur de pseudo-élément - Première lettre */
+p::first-letter {
+  font-size: 2em;
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+/* 11. Sélecteur groupé - Même style pour plusieurs éléments */
+h1, h2, h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #1e3a5f;
+}
+
+/* 12. Sélecteur avec plusieurs classes */
+.card.active {
+  border: 2px solid #10b981;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box Model -->
+            <div class="row mb-5 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="bi bi-box me-2"></i>Le Box model CSS</h4>
+                        <p class="mb-4" style="font-size: 1.2rem;">
+                            Le Box model est le concept fondamental de CSS. <br> Chaque élément HTML est une boîte 
+                            composée de 4 zones : content, padding, border et margin.
+                        </p>
+                        
+                        <div class="code-card">
+                            <div class="code-header">
+                                <div class="code-title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>
+                                    box-model.css
+                                </div>
+                                <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                    <i class="bi bi-clipboard"></i>
+                                    <span class="copy-text">Copier</span>
+                                </button>
+                            </div>
+                            <pre><code class="language-css">/* ============================= */
+/* LE BOX MODEL CSS             */
+/* ============================= */
+
+/* Exemple de carte avec box model complet */
+.card {
+  /* CONTENT - Contenu de la boîte */
+  width: 300px;
+  height: 200px;
+  
+  /* PADDING - Espace intérieur entre le contenu et la bordure */
+  padding: 20px;
+  /* ou padding: 10px 20px; (vertical horizontal) */
+  /* ou padding: 10px 20px 30px 40px; (top right bottom left) */
+  padding-top: 15px;
+  padding-right: 20px;
+  padding-bottom: 15px;
+  padding-left: 20px;
+  
+  /* BORDER - Bordure autour du padding */
+  border: 2px solid #3b82f6;
+  border-radius: 10px;
+  /* ou border-width, border-style, border-color séparément */
+  border-style: solid;  /* solid, dashed, dotted, double, none */
+  border-color: #3b82f6;
+  
+  /* MARGIN - Espace extérieur entre la bordure et les autres éléments */
+  margin: 20px;
+  /* ou margin: 10px 20px; (vertical horizontal) */
+  /* ou margin: 10px 20px 30px 40px; (top right bottom left) */
+  margin-top: 20px;
+  margin-right: auto;    /* Centrage horizontal avec auto */
+  margin-bottom: 20px;
+  margin-left: auto;     /* Centrage horizontal avec auto */
+  
+  /* BOX-SIZING - Méthode de calcul de la taille */
+  box-sizing: border-box;
+  /* border-box = width/height incluent padding et border */
+  /* content-box = width/height concernent uniquement le content (défaut) */
+}
+
+/* ============================= */
+/* EXEMPLE PRATIQUE              */
+/* ============================= */
+
+/* Carte de profil avec box model maîtrisé */
+.profile-card {
+  /* Dimensions */
+  width: 350px;
+  max-width: 100%;  /* Responsive */
+  
+  /* Espacement intérieur */
+  padding: 30px;
+  
+  /* Bordures */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  
+  /* Espacement extérieur */
+  margin: 20px auto;  /* Centré horizontalement */
+  
+  /* Fond et ombre */
+  background-color: rgba(30, 58, 95, 0.6);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  
+  /* Box model moderne */
+  box-sizing: border-box;
+}
+
+/* Image dans la carte */
+.profile-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 3px solid #3b82f6;
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Positionnement -->
+            <div class="row mb-5 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="bi bi-distribute-vertical me-2"></i>Positionnement CSS</h4>
+                        <p class="mb-4" style="font-size: 1.2rem;">
+                            Le positionnement CSS permet de contrôler précisément l'emplacement des éléments 
+                            sur la page. <br> Il existe 5 types de positionnement principaux.
+                        </p>
+                        
+                        <div class="code-card">
+                            <div class="code-header">
+                                <div class="code-title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>
+                                    positionnement.css
+                                </div>
+                                <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                    <i class="bi bi-clipboard"></i>
+                                    <span class="copy-text">Copier</span>
+                                </button>
+                            </div>
+                            <pre><code class="language-css">/* ============================= */
+/* POSITIONNEMENT CSS           */
+/* ============================= */
+
+/* 1. STATIC - Position par défaut (flux normal du document) */
+.element-static {
+  position: static;
+  /* Les propriétés top, right, bottom, left n'ont AUCUN effet */
+}
+
+/* 2. RELATIVE - Position relative à sa position normale */
+.element-relative {
+  position: relative;
+  top: 20px;    /* Décalé de 20px vers le bas */
+  left: 30px;   /* Décalé de 30px vers la droite */
+  /* L'espace d'origine est CONSERVÉ dans le flux */
+}
+
+/* 3. ABSOLUTE - Position relative au parent positionné le plus proche */
+.parent {
+  position: relative;  /* Devient le référent pour les enfants absolute */
+}
+
+.element-absolute {
+  position: absolute;
+  top: 0;
+  right: 0;
+  /* L'élément est RETIRÉ du flux normal */
+  /* Se positionne par rapport au premier parent non-static */
+}
+
+/* 4. FIXED - Position fixe par rapport à la fenêtre du navigateur */
+.navbar-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  /* Reste visible même lors du scroll */
+  /* Retiré du flux normal */
+}
+
+/* 5. STICKY - Hybride entre relative et fixed */
+.sticky-header {
+  position: sticky;
+  top: 0;
+  /* Se comporte comme relative jusqu'à atteindre top: 0 */
+  /* Puis devient fixed durant le scroll */
+  background-color: white;
+  z-index: 100;
+}
+
+/* ============================= */
+/* EXEMPLES PRATIQUES            */
+/* ============================= */
+
+/* Bouton "Retour en haut" en position fixed */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  background-color: #3b82f6;
+  border-radius: 50%;
+  z-index: 999;
+}
+
+/* Badge sur une carte (absolute dans relative) */
+.card {
+  position: relative;
+  padding: 20px;
+}
+
+.badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #ef4444;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+/* Navigation sticky */
+nav {
+  position: sticky;
+  top: 0;
+  background-color: rgba(10, 22, 40, 0.9);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Display -->
+            <div class="row fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="bi bi-layout-three-columns me-2"></i>Propriété display</h4>
+                        <p class="mb-4" style="font-size: 1.2rem;">
+                            La propriété display détermine comment un élément s'affiche et interagit avec les autres éléments.
+                        </p>
+                        
+                        <div class="code-card">
+                            <div class="code-header">
+                                <div class="code-title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>
+                                    display.css
+                                </div>
+                                <button class="copy-btn" onclick="copyCode(this)" aria-label="Copier le code">
+                                    <i class="bi bi-clipboard"></i>
+                                    <span class="copy-text">Copier</span>
+                                </button>
+                            </div>
+                            <pre><code class="language-css">/* ============================= */
+/* PROPRIÉTÉ DISPLAY            */
+/* ============================= */
+
+/* 1. BLOCK - Prend toute la largeur disponible */
+.element-block {
+  display: block;
+  /* Commence sur une nouvelle ligne */
+  /* Accepte width, height, margin, padding */
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Exemples d'éléments block par défaut : */
+/* div, p, h1-h6, header, footer, section, article, nav */
+
+/* 2. INLINE - Prend uniquement la largeur du contenu */
+.element-inline {
+  display: inline;
+  /* Reste sur la même ligne */
+  /* N'accepte PAS width et height */
+  /* Accepte margin/padding horizontal uniquement */
+  padding: 0 10px;
+}
+
+/* Exemples d'éléments inline par défaut : */
+/* span, a, strong, em, img */
+
+/* 3. INLINE-BLOCK - Hybride block/inline */
+.element-inline-block {
+  display: inline-block;
+  /* Reste sur la même ligne (comme inline) */
+  /* Mais accepte width, height, margin, padding (comme block) */
+  width: 200px;
+  height: 100px;
+  margin: 10px;
+  padding: 15px;
+}
+
+/* 4. NONE - Masque complètement l'élément */
+.element-hidden {
+  display: none;
+  /* L'élément disparaît ET ne prend plus de place */
+  /* Différent de visibility: hidden qui garde l'espace */
+}
+
+/* 5. FLEX - Conteneur flexible (CSS3) */
+.container-flex {
+  display: flex;
+  /* Active le modèle flexbox */
+  /* Les enfants deviennent des flex items */
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* 6. GRID - Grille CSS (CSS3) */
+.container-grid {
+  display: grid;
+  /* Active le modèle grid */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* ============================= */
+/* EXEMPLES PRATIQUES            */
+/* ============================= */
+
+/* Menu de navigation horizontal */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav li {
+  display: inline-block;
+}
+
+/* Boutons alignés */
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #3b82f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* Masquer un élément de façon responsive */
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none;
+  }
+}
+
+/* Grille de cartes */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anglais technique -->
+    <section class="section" id="anglais">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.3rem;"><i class="bi bi-translate me-2"></i>Module 5</span>
+                <h2 class="section-title">Anglais technique</h2>
+                <p class="section-desc" style="font-size: 1.3rem;">Le vocabulaire essentiel du développeur web</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Vocabulaire HTML -->
+                <div class="col-md-6 fade-in">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-4"><i class="bi bi-filetype-html me-2"></i>Vocabulaire HTML</h4>
+                        <div class="vocab-table">
+                            <div class="vocab-row">
+                                <span class="vocab-en">Tag</span>
+                                <span class="vocab-fr">Balise</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Attribute</span>
+                                <span class="vocab-fr">Attribut</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Element</span>
+                                <span class="vocab-fr">Élément</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Markup</span>
+                                <span class="vocab-fr">Balisage</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Semantic</span>
+                                <span class="vocab-fr">Sémantique</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Heading</span>
+                                <span class="vocab-fr">Titre (h1-h6)</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Paragraph</span>
+                                <span class="vocab-fr">Paragraphe</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Link</span>
+                                <span class="vocab-fr">Lien</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Anchor</span>
+                                <span class="vocab-fr">Ancre (balise a)</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Image</span>
+                                <span class="vocab-fr">Image</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Form</span>
+                                <span class="vocab-fr">Formulaire</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Input</span>
+                                <span class="vocab-fr">Champ de saisie</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Button</span>
+                                <span class="vocab-fr">Bouton</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Table</span>
+                                <span class="vocab-fr">Tableau</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">List</span>
+                                <span class="vocab-fr">Liste</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vocabulaire CSS -->
+                <div class="col-md-6 fade-in">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-4"><i class="bi bi-filetype-css me-2"></i>Vocabulaire CSS</h4>
+                        <div class="vocab-table">
+                            <div class="vocab-row">
+                                <span class="vocab-en">Selector</span>
+                                <span class="vocab-fr">Sélecteur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Property</span>
+                                <span class="vocab-fr">Propriété</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Value</span>
+                                <span class="vocab-fr">Valeur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Stylesheet</span>
+                                <span class="vocab-fr">Feuille de style</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Class</span>
+                                <span class="vocab-fr">Classe</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">ID</span>
+                                <span class="vocab-fr">Identifiant</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Padding</span>
+                                <span class="vocab-fr">Espacement interne</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Margin</span>
+                                <span class="vocab-fr">Espacement externe</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Border</span>
+                                <span class="vocab-fr">Bordure</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Background</span>
+                                <span class="vocab-fr">Arrière-plan</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Font</span>
+                                <span class="vocab-fr">Police de caractères</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Color</span>
+                                <span class="vocab-fr">Couleur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Width</span>
+                                <span class="vocab-fr">Largeur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Height</span>
+                                <span class="vocab-fr">Hauteur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Display</span>
+                                <span class="vocab-fr">Affichage</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vocabulaire développement -->
+                <div class="col-md-6 fade-in">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-4"><i class="bi bi-code-slash me-2"></i>Vocabulaire développement</h4>
+                        <div class="vocab-table">
+                            <div class="vocab-row">
+                                <span class="vocab-en">Browser</span>
+                                <span class="vocab-fr">Navigateur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Server</span>
+                                <span class="vocab-fr">Serveur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Client</span>
+                                <span class="vocab-fr">Client</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Responsive</span>
+                                <span class="vocab-fr">Adaptatif</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Mobile-first</span>
+                                <span class="vocab-fr">Priorité mobile</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Breakpoint</span>
+                                <span class="vocab-fr">Point de rupture</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Framework</span>
+                                <span class="vocab-fr">Cadre de travail</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Library</span>
+                                <span class="vocab-fr">Bibliothèque</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Debug</span>
+                                <span class="vocab-fr">Déboguer</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Bug</span>
+                                <span class="vocab-fr">Bogue / Erreur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Code editor</span>
+                                <span class="vocab-fr">Éditeur de code</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Extension</span>
+                                <span class="vocab-fr">Extension</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">DevTools</span>
+                                <span class="vocab-fr">Outils développeur</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Layout</span>
+                                <span class="vocab-fr">Mise en page</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Viewport</span>
+                                <span class="vocab-fr">Zone d'affichage</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Messages d'erreur courants -->
+                <div class="col-md-6 fade-in">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-4"><i class="bi bi-exclamation-triangle me-2"></i>Messages d'erreur courants</h4>
+                        <div class="vocab-table">
+                            <div class="vocab-row">
+                                <span class="vocab-en">Syntax error</span>
+                                <span class="vocab-fr">Erreur de syntaxe</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Unclosed tag</span>
+                                <span class="vocab-fr">Balise non fermée</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Missing attribute</span>
+                                <span class="vocab-fr">Attribut manquant</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Invalid property</span>
+                                <span class="vocab-fr">Propriété invalide</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">File not found</span>
+                                <span class="vocab-fr">Fichier introuvable</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">404 error</span>
+                                <span class="vocab-fr">Erreur 404</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Permission denied</span>
+                                <span class="vocab-fr">Permission refusée</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Unexpected token</span>
+                                <span class="vocab-fr">Caractère inattendu</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Loading failed</span>
+                                <span class="vocab-fr">Échec du chargement</span>
+                            </div>
+                            <div class="vocab-row">
+                                <span class="vocab-en">Connection refused</span>
+                                <span class="vocab-fr">Connexion refusée</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="section bg-darker">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card conclusion-card fade-in">
+                        <div class="conclusion-icon">
+                            <i class="bi bi-trophy"></i>
+                        </div>
+                        <h3 class="conclusion-title">Félicitations nous avons terminé le premier mois !</h3>
+                        <p class="conclusion-text">
+                            Vous venez de franchir une étape cruciale de votre formation. <br> En maîtrisant les fondamentaux 
+                            HTML5 et CSS3, vous possédez désormais les bases solides nécessaires à tout développeur web.
+                            <br><br>
+                            
+                            Vous avez appris à :
+                        </p>
+                        <ul class="conclusion-list">
+                            <li style="font-size: 1.3rem;"><i class="bi bi-check-circle-fill me-2"></i>Installer et configurer un environnement de développement professionnel</li>
+                            <li style="font-size: 1.3rem;"><i class="bi bi-check-circle-fill me-2"></i>Structurer des pages web accessibles et sémantiques en HTML5</li>
+                            <li style="font-size: 1.3rem;"><i class="bi bi-check-circle-fill me-2"></i>Styliser vos pages avec CSS3 (sélecteurs, box model, positionnement)</li>
+                            <li style="font-size: 1.3rem;"><i class="bi bi-check-circle-fill me-2"></i>Comprendre le vocabulaire technique anglais du développement web</li>
+                        </ul>
+                        <p class="conclusion-text">
+                            <br>
+                            <strong style="font-size: 1.3rem;">Mais ce n'est que le début de l'aventure !</strong>
+                            <br><br>
+                            
+                            Le mois prochain, nous entrerons dans le vif du sujet avec le <strong>MOIS 2 : CSS avancé & maquettage</strong>. 
+                            Vous découvrirez :
+                        </p>
+                        <ul class="conclusion-list">
+                            <li style="font-size: 1.3rem;"><i class="bi bi-arrow-right-circle-fill me-2" style="color: var(--accent-cyan);"></i>Flexbox et Grid pour des mises en page modernes</li>
+                            <li style="font-size: 1.3rem;"><i class="bi bi-arrow-right-circle-fill me-2" style="color: var(--accent-cyan);"></i>Les animations et transitions CSS3</li>
+                            <li style="font-size: 1.3rem;"><i class="bi bi-arrow-right-circle-fill me-2" style="color: var(--accent-cyan);"></i>Le responsive design et les media queries</li>
+                            <li style="font-size: 1.3rem;"><i class="bi bi-arrow-right-circle-fill me-2" style="color: var(--accent-cyan);"></i>L'intégration de maquettes professionnelles</li>
+                            <li style="font-size: 1.3rem;"><i class="bi bi-arrow-right-circle-fill me-2" style="color: var(--accent-cyan);"></i>Les préprocesseurs CSS (Sass)</li>
+                        </ul>
+                        <p class="conclusion-text" style="font-size: 1.3rem;">
+                            <br>
+                            Continuez à pratiquer quotidiennement, explorez la documentation, 
+                            et n'hésitez jamais à poser des questions. <br> Le développement web est un apprentissage continu, 
+                            et chaque ligne de code vous rapproche de votre objectif professionnel.
+                            <br><br>
+                            
+                            <strong class="gradient-text" style="font-size: 1.3rem;">
+                                Préparez-vous pour le MOIS 2 : CSS avancé & maquettage !
+                            </strong>
+                            <br><br>
+                            
+                            À très bientôt,<br>
+                            <em>Votre formateur - MODE 83</em>
+                        </p>
+                        <div class="text-center mt-4">
+                            <a href="#accueil" class="btn btn-gradient btn-lg">
+                                <i class="bi bi-arrow-clockwise me-2"></i>Revoir le programme
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <i class="bi bi-code-slash me-2"></i>MODE 83
+                    </div>
+                    <p class="footer-text">
+                        Centre de formation au numérique depuis 1996.<br>
+                        Draguignan, Var (83) <br>
+                        
+                    </p>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase small text-white mb-3">Formation</h6>
+                    <div class="footer-links">
+                        <a href="#"><i class="bi bi-patch-check me-2"></i>MOIS 1 - HTML5 / CSS3 Bases</a>
+                        <a href="#"><i class="bi bi-clock me-2"></i>105 heures de formation</a>
+                        <a href="#"><i class="bi bi-award me-2"></i>CCP1 Front-end</a>
+                        <a href="mois1-exercices.html"><i class="bi bi-journal-code me-2"></i>Exercices pratiques</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase small text-white mb-3">Informations</h6>
+                    <div class="footer-links">
+                        <a href="#"><i class="bi bi-calendar-check me-2"></i>Titre RNCP37674</a>
+                        <a href="#"><i class="bi bi-mortarboard me-2"></i>Niveau 5 (Bac+2)</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: var(--glass-border);">
+            <div class="text-center">
+                <p class="text-white small mb-0">
+                    © 2026 MODE 83 - MOIS 1 : Démarrage & bases HTML5/CSS3 - Formation DWWM
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button PREMIUM -->
+    <button class="back-to-top" id="backToTop" title="Retour en haut" aria-label="Retour en haut de la page">
+        <i class="bi bi-chevron-double-up"></i>
+    </button>
+
+    <!-- Print Button -->
+    <button class="print-btn" id="printBtn" title="Imprimer" aria-label="Imprimer la page">
+        <i class="bi bi-printer"></i>
+    </button>
+
+    <!-- Bootstrap 5.3.0 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Highlight.js pour coloration syntaxique -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
